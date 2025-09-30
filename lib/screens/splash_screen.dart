@@ -37,7 +37,6 @@ class _SplashScreenState extends State<SplashScreen>
               FadeTransition(opacity: a, child: child)));
     });
   }
-
   @override Widget build(BuildContext context) {
     final cs = Theme
         .of(context)
