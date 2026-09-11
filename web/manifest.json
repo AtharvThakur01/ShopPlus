@@ -1,0 +1,11 @@
+{
+  "name": "ShopPlus",
+  "short_name": "ShopPlus",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "description": "A polished Flutter shopping demo with catalog, wishlist, cart, checkout, orders, and profile flow.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}

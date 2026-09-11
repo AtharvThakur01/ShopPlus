@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760">
+  <rect width="1280" height="760" fill="#f8fafc"/>
+  <rect x="0" y="0" width="1280" height="72" fill="#ffffff"/>
+  <text x="36" y="45" font-family="Arial" font-size="26" font-weight="700" fill="#111827">ShopPlus</text>
+  <rect x="44" y="104" width="1192" height="150" rx="22" fill="#dbeafe"/>
+  <text x="82" y="160" font-family="Arial" font-size="34" font-weight="800" fill="#111827">Curated picks for Atharv</text>
+  <text x="82" y="204" font-family="Arial" font-size="20" fill="#374151">Browse products, save favorites, and complete checkout in one smooth demo.</text>
+  <text x="1130" y="198" font-family="Arial" font-size="72">🛍️</text>
+  <rect x="44" y="284" width="1192" height="56" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="76" y="319" font-family="Arial" font-size="19" fill="#64748b">Search products or categories</text>
+  <g font-family="Arial" font-size="18" fill="#0f172a">
+    <rect x="44" y="366" width="60" height="36" rx="18" fill="#e2e8f0"/><text x="63" y="390">All</text>
+    <rect x="116" y="366" width="108" height="36" rx="18" fill="#e2e8f0"/><text x="134" y="390">Footwear</text>
+    <rect x="236" y="366" width="124" height="36" rx="18" fill="#e2e8f0"/><text x="254" y="390">Accessories</text>
+    <rect x="372" y="366" width="78" height="36" rx="18" fill="#e2e8f0"/><text x="390" y="390">Home</text>
+  </g>
+  <g font-family="Arial">
+    <rect x="44" y="430" width="370" height="260" rx="18" fill="#ffffff"/>
+    <rect x="68" y="454" width="322" height="112" rx="16" fill="#dbeafe"/>
+    <text x="205" y="528" font-size="54">👟</text>
+    <text x="68" y="604" font-size="22" font-weight="800" fill="#111827">Urban Runner Sneakers</text>
+    <text x="68" y="634" font-size="17" fill="#64748b">Footwear</text>
+    <text x="68" y="670" font-size="22" font-weight="800" fill="#111827">$89.99</text>
+    <rect x="304" y="638" width="86" height="38" rx="19" fill="#2563eb"/>
+    <text x="331" y="664" font-size="17" fill="#ffffff">Add</text>
+    <rect x="455" y="430" width="370" height="260" rx="18" fill="#ffffff"/>
+    <rect x="479" y="454" width="322" height="112" rx="16" fill="#dcfce7"/>
+    <text x="616" y="528" font-size="54">👜</text>
+    <text x="479" y="604" font-size="22" font-weight="800" fill="#111827">Canvas Utility Tote</text>
+    <text x="479" y="634" font-size="17" fill="#64748b">Accessories</text>
+    <text x="479" y="670" font-size="22" font-weight="800" fill="#111827">$42.50</text>
+    <rect x="715" y="638" width="86" height="38" rx="19" fill="#2563eb"/>
+    <text x="742" y="664" font-size="17" fill="#ffffff">Add</text>
+    <rect x="866" y="430" width="370" height="260" rx="18" fill="#ffffff"/>
+    <rect x="890" y="454" width="322" height="112" rx="16" fill="#fef9c3"/>
+    <text x="1027" y="528" font-size="54">💡</text>
+    <text x="890" y="604" font-size="22" font-weight="800" fill="#111827">Minimal Desk Lamp</text>
+    <text x="890" y="634" font-size="17" fill="#64748b">Home</text>
+    <text x="890" y="670" font-size="22" font-weight="800" fill="#111827">$64.00</text>
+    <rect x="1126" y="638" width="86" height="38" rx="19" fill="#2563eb"/>
+    <text x="1153" y="664" font-size="17" fill="#ffffff">Add</text>
+  </g>
+</svg>
