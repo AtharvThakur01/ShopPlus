@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#000000" opacity="0.08"/>
+  <rect x="0" y="324" width="390" height="520" rx="28" fill="#ffffff"/>
+  <rect x="166" y="340" width="58" height="5" rx="3" fill="#cbd5e1"/>
+  <text x="160" y="434" font-family="Arial" font-size="70">👟</text>
+  <text x="24" y="518" font-family="Arial" font-size="27" font-weight="900" fill="#111827">Urban Runner Sneakers</text>
+  <text x="24" y="560" font-family="Arial" font-size="16" fill="#475569">Breathable everyday sneakers with a</text>
+  <text x="24" y="584" font-family="Arial" font-size="16" fill="#475569">cushioned sole and city-ready grip.</text>
+  <text x="24" y="640" font-family="Arial" font-size="17" fill="#111827">⭐ 4.7 rating</text>
+  <text x="286" y="640" font-family="Arial" font-size="22" font-weight="900" fill="#111827">$89.99</text>
+  <rect x="24" y="700" width="342" height="54" rx="27" fill="#2563eb"/>
+  <text x="145" y="735" font-family="Arial" font-size="17" font-weight="700" fill="#ffffff">Add to cart</text>
+</svg>

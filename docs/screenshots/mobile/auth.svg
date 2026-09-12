@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#f8fafc"/>
+  <circle cx="195" cy="142" r="44" fill="#dbeafe"/>
+  <text x="172" y="158" font-family="Arial" font-size="28" font-weight="800" fill="#1d4ed8">S+</text>
+  <text x="92" y="228" font-family="Arial" font-size="30" font-weight="900" fill="#111827">Welcome back</text>
+  <text x="54" y="260" font-family="Arial" font-size="15" fill="#64748b">Sign in to browse, save favorites, checkout,</text>
+  <text x="111" y="282" font-family="Arial" font-size="15" fill="#64748b">and track orders.</text>
+  <rect x="24" y="326" width="342" height="58" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="361" font-family="Arial" font-size="16" fill="#111827">Atharv Thakur</text>
+  <rect x="24" y="404" width="342" height="58" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="439" font-family="Arial" font-size="16" fill="#111827">atharv@example.com</text>
+  <rect x="24" y="498" width="342" height="52" rx="26" fill="#2563eb"/>
+  <text x="163" y="531" font-family="Arial" font-size="17" font-weight="700" fill="#ffffff">Sign in</text>
+  <text x="97" y="590" font-family="Arial" font-size="15" fill="#2563eb">New here? Create an account</text>
+  <text x="136" y="628" font-family="Arial" font-size="15" fill="#2563eb">Forgot password?</text>
+</svg>

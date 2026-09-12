@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#f8fafc"/>
+  <rect width="390" height="88" fill="#ffffff"/>
+  <text x="24" y="55" font-family="Arial" font-size="24" font-weight="800" fill="#111827">ShopPlus</text>
+  <text x="16" y="132" font-family="Arial" font-size="29" font-weight="900" fill="#111827">Profile</text>
+  <rect x="16" y="158" width="358" height="56" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="38" y="193" font-family="Arial" font-size="16" fill="#111827">Atharv Thakur</text>
+  <rect x="16" y="230" width="358" height="56" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="38" y="265" font-family="Arial" font-size="16" fill="#111827">atharv@example.com</text>
+  <rect x="16" y="304" width="358" height="50" rx="25" fill="#2563eb"/>
+  <text x="144" y="336" font-family="Arial" font-size="16" font-weight="700" fill="#ffffff">Save profile</text>
+  <text x="16" y="416" font-family="Arial" font-size="24" font-weight="900" fill="#111827">Orders</text>
+  <rect x="16" y="446" width="358" height="82" rx="18" fill="#ffffff"/>
+  <circle cx="58" cy="487" r="27" fill="#dbeafe"/>
+  <text x="43" y="498" font-family="Arial" font-size="27">🧾</text>
+  <text x="100" y="482" font-family="Arial" font-size="17" font-weight="800" fill="#111827">SP-482913</text>
+  <text x="100" y="506" font-family="Arial" font-size="14" fill="#64748b">1 item group - order history</text>
+  <text x="290" y="493" font-family="Arial" font-size="15" font-weight="900" fill="#111827">$194.38</text>
+  <rect x="0" y="760" width="390" height="84" fill="#ffffff"/>
+  <text x="38" y="805" font-family="Arial" font-size="22">🏬</text><text x="120" y="805" font-family="Arial" font-size="22">♡</text><text x="204" y="805" font-family="Arial" font-size="22">🛒</text><text x="288" y="805" font-family="Arial" font-size="22">👤</text>
+</svg>

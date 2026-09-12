@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#f8fafc"/>
+  <rect width="390" height="88" fill="#ffffff"/>
+  <text x="24" y="55" font-family="Arial" font-size="24" font-weight="800" fill="#111827">ShopPlus</text>
+  <text x="24" y="132" font-family="Arial" font-size="29" font-weight="900" fill="#111827">Wishlist</text>
+  <rect x="16" y="166" width="358" height="82" rx="18" fill="#ffffff"/>
+  <circle cx="58" cy="207" r="27" fill="#dbeafe"/><text x="44" y="218" font-family="Arial" font-size="28">👟</text>
+  <text x="100" y="202" font-family="Arial" font-size="17" font-weight="800" fill="#111827">Urban Runner Sneakers</text>
+  <text x="100" y="226" font-family="Arial" font-size="14" fill="#64748b">$89.99 - Footwear</text>
+  <rect x="294" y="188" width="58" height="36" rx="18" fill="#dbeafe"/>
+  <text x="314" y="211" font-family="Arial" font-size="14" fill="#1d4ed8">Add</text>
+  <rect x="0" y="760" width="390" height="84" fill="#ffffff"/>
+  <text x="38" y="805" font-family="Arial" font-size="22">🏬</text><text x="120" y="805" font-family="Arial" font-size="22">♥</text><text x="204" y="805" font-family="Arial" font-size="22">🛒</text><text x="288" y="805" font-family="Arial" font-size="22">👤</text>
+</svg>

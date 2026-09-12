@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#f8fafc"/>
+  <rect width="390" height="88" fill="#ffffff"/>
+  <text x="24" y="55" font-family="Arial" font-size="24" font-weight="800" fill="#111827">ShopPlus</text>
+  <text x="336" y="55" font-family="Arial" font-size="24" fill="#111827">☾</text>
+  <rect x="16" y="108" width="358" height="138" rx="22" fill="#dbeafe"/>
+  <text x="36" y="154" font-family="Arial" font-size="24" font-weight="900" fill="#111827">Curated picks for Atharv</text>
+  <text x="36" y="186" font-family="Arial" font-size="15" fill="#334155">Browse 6 products, save favorites,</text>
+  <text x="36" y="207" font-family="Arial" font-size="15" fill="#334155">and complete checkout.</text>
+  <text x="303" y="194" font-family="Arial" font-size="48">🛍️</text>
+  <rect x="16" y="268" width="358" height="54" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="301" font-family="Arial" font-size="15" fill="#64748b">Search products or categories</text>
+  <rect x="16" y="344" width="54" height="34" rx="17" fill="#2563eb"/>
+  <text x="33" y="366" font-family="Arial" font-size="14" fill="#ffffff">All</text>
+  <rect x="80" y="344" width="94" height="34" rx="17" fill="#e2e8f0"/>
+  <text x="100" y="366" font-family="Arial" font-size="14" fill="#0f172a">Footwear</text>
+  <rect x="16" y="406" width="358" height="236" rx="18" fill="#ffffff"/>
+  <rect x="30" y="420" width="330" height="126" rx="16" fill="#dbeafe"/>
+  <text x="171" y="499" font-family="Arial" font-size="52">👟</text>
+  <text x="30" y="584" font-family="Arial" font-size="19" font-weight="900" fill="#111827">Urban Runner Sneakers</text>
+  <text x="30" y="611" font-family="Arial" font-size="14" fill="#64748b">Footwear</text>
+  <text x="30" y="638" font-family="Arial" font-size="18" font-weight="900" fill="#111827">$89.99</text>
+  <rect x="274" y="604" width="72" height="38" rx="19" fill="#dbeafe"/>
+  <text x="297" y="628" font-family="Arial" font-size="15" fill="#1d4ed8">Add</text>
+  <rect x="0" y="760" width="390" height="84" fill="#ffffff"/>
+  <text x="38" y="805" font-family="Arial" font-size="22">🏬</text><text x="120" y="805" font-family="Arial" font-size="22">♡</text><text x="204" y="805" font-family="Arial" font-size="22">🛒</text><text x="288" y="805" font-family="Arial" font-size="22">👤</text>
+</svg>

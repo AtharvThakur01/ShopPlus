@@ -1,26 +1,31 @@
 # ShopPlus
 
-ShopPlus is a polished Flutter shopping demo with a complete end-to-end customer flow: authentication, product discovery, wishlist, cart, checkout, order history, profile editing, local persistence, and light/dark theme switching.
+ShopPlus is a polished Flutter shopping demo with a complete end-to-end mobile customer flow: splash, authentication, product discovery, product details, wishlist, cart, checkout, order confirmation, order history, profile editing, local persistence, and light/dark theme switching.
 
-![Catalog screenshot](docs/screenshots/catalog.svg)
+![Mobile catalog screenshot](docs/screenshots/mobile/catalog.svg)
 
 ## Features
 
 - Sign in, sign up toggle, forgot password feedback, and logout.
+- Splash screen while local preferences load.
 - Responsive product catalog with search, categories, product details, ratings, and add-to-cart actions.
 - Wishlist with local persistence.
 - Cart quantity controls, subtotal, shipping, tax, and checkout summary.
-- Order placement and order history.
+- Order placement, confirmation screen, and order history.
 - Editable profile details saved locally with `SharedPreferences`.
 - Light and dark theme support using Material 3.
 - State management with `provider`.
 - Unit tests for core cart and checkout state behavior.
 
-## Screenshots
+## Mobile Flow Screenshots
 
-| Catalog | Checkout | Account |
-| --- | --- | --- |
-| ![Catalog](docs/screenshots/catalog.svg) | ![Checkout](docs/screenshots/checkout.svg) | ![Account](docs/screenshots/account.svg) |
+| Splash | Auth | Catalog | Details |
+| --- | --- | --- | --- |
+| ![Splash](docs/screenshots/mobile/splash.svg) | ![Auth](docs/screenshots/mobile/auth.svg) | ![Catalog](docs/screenshots/mobile/catalog.svg) | ![Details](docs/screenshots/mobile/product-details.svg) |
+
+| Wishlist | Cart | Success | Account |
+| --- | --- | --- | --- |
+| ![Wishlist](docs/screenshots/mobile/wishlist.svg) | ![Cart](docs/screenshots/mobile/cart.svg) | ![Success](docs/screenshots/mobile/order-success.svg) | ![Account](docs/screenshots/mobile/account.svg) |
 
 ## Tech Stack
 
@@ -35,12 +40,18 @@ ShopPlus is a polished Flutter shopping demo with a complete end-to-end customer
 
 ```text
 lib/
-  main.dart                 # App entry, models, state, and screens
+  main.dart                 # App bootstrap
+  app.dart                  # Theme and initial route selection
+  data/                     # Seeded catalog data
+  models/                   # Product, cart, and order models
+  screens/                  # Splash, auth, catalog, wishlist, cart, success, account
+  state/                    # Provider-backed ShopState
+  widgets/                  # Reusable UI components
 test/
   shop_state_test.dart      # Cart and checkout state tests
 docs/
   END_TO_END_FLOW.md        # Product and technical flow documentation
-  screenshots/              # README screenshots
+  screenshots/mobile/       # Mobile portrait flow screenshots
 ```
 
 ## Run Locally
